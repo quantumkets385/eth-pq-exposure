@@ -1,0 +1,8 @@
+[package]
+name = "eth-pq-exposure"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Ethereum ECDSA public-key exposure analysis and zero-dependency secp256k1 ecrecover CLI"
+
+[dependencies]
