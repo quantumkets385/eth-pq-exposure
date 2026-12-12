@@ -1,0 +1,18 @@
+{
+  "network": "ethereum-mainnet",
+  "snapshot_block": 26594305,
+  "snapshot_block_timestamp_utc": "2026-12-09T18:06:23Z",
+  "window_utc": {
+    "start": "2025-06-09T00:00:00Z",
+    "end": "2026-12-09T18:00:00Z"
+  },
+  "metrics": {
+    "total_active_exposed_18m": 123315684,
+    "nonce_ge_3": 44154272,
+    "nonce_ge_10": 14501987,
+    "nonce_ge_100": 1885257,
+    "bal_ge_0005_eth": 6018651,
+    "nonce_ge_3_and_bal_ge_001_eth": 2983327,
+    "total_eth_exposed_18m": 27327264.73
+  }
+}

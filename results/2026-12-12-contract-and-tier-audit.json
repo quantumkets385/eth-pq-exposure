@@ -1,0 +1,97 @@
+{
+  "network": "ethereum-mainnet",
+  "snapshot_block": 26594305,
+  "sender_window_utc": {
+    "start": "2025-06-09T00:00:00Z",
+    "end": "2026-12-09T18:00:00Z"
+  },
+  "balance_snapshot_utc": "2026-12-12T11:27:00Z",
+  "notes": "Broad 18-month balance tiers reflect mainnet state balances on 2026-12-12 for the fixed 123,315,684 sender set observed from 2025-06-09 through 2026-12-09. Active funded everyday EOA buckets are measured at block 26594305 after excluding deployed smart contracts (0), public CEX/custody/miner/MEV labels, and automated high-frequency accounts (>= 50,000 txs).",
+  "metrics": {
+    "total_active_exposed_18m": 123315684,
+    "total_eth_exposed_18m": 27252143.39,
+    "contract_overlap_count": 0,
+    "contract_overlap_eth": 0.0,
+    "system_and_precompile_overlap_count": 0,
+    "eip7702_type4_sender_count": 754707,
+    "eip7702_type4_sender_share_pct": 0.61,
+    "eip7702_type4_sender_eth": 193718.10,
+    "balance_tiers": {
+      "lt_1000_eth": {
+        "addresses": 123313389,
+        "address_share_pct": 99.998,
+        "eth": 6586888.54,
+        "eth_share_pct": 24.17
+      },
+      "ge_1000_eth": {
+        "addresses": 2295,
+        "address_share_pct": 0.002,
+        "eth": 20665254.85,
+        "eth_share_pct": 75.83
+      },
+      "lt_10000_eth": {
+        "addresses": 123315377,
+        "address_share_pct": 99.9998,
+        "eth": 12145249.04,
+        "eth_share_pct": 44.57
+      },
+      "ge_10000_eth": {
+        "addresses": 307,
+        "address_share_pct": 0.0002,
+        "eth": 15106894.35,
+        "eth_share_pct": 55.43
+      },
+      "ge_50000_eth": {
+        "addresses": 74,
+        "address_share_pct": 0.00006,
+        "eth": 10389221.74,
+        "eth_share_pct": 38.12
+      },
+      "ge_100000_eth": {
+        "addresses": 21,
+        "address_share_pct": 0.00002,
+        "eth": 6635301.50,
+        "eth_share_pct": 24.35
+      }
+    },
+    "active_funded_everyday_eoas": {
+      "snapshot_block": 26594305,
+      "filters": {
+        "active_window_months": 18,
+        "min_nonce": 3,
+        "max_nonce_excl": 50000,
+        "min_balance_eth": 0.01,
+        "contracts_excluded": 0,
+        "public_cex_and_bot_excluded": 1523
+      },
+      "clean_all_funded": {
+        "addresses": 2971724,
+        "eth": 15702566.97
+      },
+      "clean_lt_10000_eth": {
+        "addresses": 2971509,
+        "excluded_ge_10000_eth": 215,
+        "eth": 9312438.54
+      },
+      "clean_001_to_1000_eth": {
+        "addresses": 2970034,
+        "excluded_ge_1000_eth": 1690,
+        "excluded_ge_1000_eth_sum": 10290065.20,
+        "eth": 5412501.77,
+        "mean_eth": 1.8224,
+        "median_eth": 0.0293,
+        "p75_eth": 0.1116,
+        "p90_eth": 1.0155,
+        "p99_eth": 31.4340,
+        "median_lifetime_txs": 13,
+        "buckets": [
+          { "range_eth": "0.01-0.1", "addresses": 2185887, "eth": 61010.89 },
+          { "range_eth": "0.1-1", "addresses": 477827, "eth": 160824.32 },
+          { "range_eth": "1-10", "addresses": 231080, "eth": 729622.81 },
+          { "range_eth": "10-100", "addresses": 65193, "eth": 1831496.77 },
+          { "range_eth": "100-1000", "addresses": 10047, "eth": 2629546.97 }
+        ]
+      }
+    }
+  }
+}
