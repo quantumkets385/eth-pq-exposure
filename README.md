@@ -71,7 +71,7 @@ go run ./cmd/eth-pq-exposure -ecrecover -hash 0x<hash32> -v <0|1|27|28> -r 0x<r3
 
 ## Ongoing Notes
 
-Live field notes, updated chain measurements, and follow-up post-quantum cryptography experiments are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
+Live field notes, updated chain measurements, and follow-up post-quantum cryptography work behind [Kets](https://kets.gg) are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
 
 ## License
 
