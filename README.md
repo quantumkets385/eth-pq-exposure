@@ -1,5 +1,7 @@
 # eth-pq-exposure
 
+One outgoing transaction exposes your Ethereum public key on-chain forever. At block `26,594,305`, `123,315,684` active Ethereum EOAs (`27.25M ETH`) have already exposed their raw secp256k1 public keys.
+
 Aggregate Ethereum mainnet ECDSA public-key exposure measurements at block
 `26594305` and a zero-dependency Go CLI for recovering exposed secp256k1 public
 keys from signed Ethereum transactions offline.
@@ -69,9 +71,20 @@ go run ./cmd/eth-pq-exposure -raw-tx 0x...
 go run ./cmd/eth-pq-exposure -ecrecover -hash 0x<hash32> -v <0|1|27|28> -r 0x<r32> -s 0x<s32>
 ```
 
+## Security & AI Audit Checklist
+
+Point your local AI (Claude, GPT, Cursor) or read the source directly to verify:
+
+- **Zero external dependencies**: `go.mod` uses the Go standard library only (no third-party crypto or network packages).
+- **Zero private key access**: The CLI never reads keystores, seed phrases, environment secrets, or wallet files.
+- **100% offline execution**: Verification runs completely offline against raw signed transaction bytes or `(hash, v, r, s)` tuples with zero outbound HTTP or RPC calls.
+- **No plaintext address lists**: Published data contains aggregate cohort statistics and deterministic cryptographic code only.
+
 ## Ongoing Notes
 
-Live field notes, updated chain measurements, and follow-up post-quantum cryptography work behind [Kets](https://kets.gg) are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
+Live field notes, updated chain measurements, and follow-up post-quantum cryptography experiments are posted first on X at [@quantum_ket](https://x.com/quantum_ket) and [kets.gg](https://kets.gg).
+
+Star this repo to track updated Ethereum post-quantum exposure snapshots ahead of Hegotá (EIP-8141).
 
 ## License
 
